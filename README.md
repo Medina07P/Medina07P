@@ -20,7 +20,7 @@
 - <img src="assets/icons/network.svg" width="18" height="18" align="absmiddle" alt=""> Network technician (SENA) with hands-on experience in **MikroTik** and Cisco equipment (FUTUTEL S.A.S, 2022 – 2025)
 - <img src="assets/icons/coffee.svg" width="18" height="18" align="absmiddle" alt=""> Founder of **Café Valdore**, a specialty coffee e-commerce from Pitalito, Huila
 - <img src="assets/icons/shield-check.svg" width="18" height="18" align="absmiddle" alt=""> Research interests: AI, cybersecurity, networks and telecommunications, quantum computing
-- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to new opportunities** · [Resume](https://drive.google.com/file/d/19OErVTlwmXj9xAT7m70MVlOuDYAig0GY/view?usp=drive_link) <!-- TODO: replace with the updated PDF link -->
+- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to new opportunities** · [Resume](https://drive.google.com/file/d/19OErVTlwmXj9xAT7m70MVlOuDYAig0GY/view?usp=drive_link)
 
 ---
 
@@ -38,6 +38,7 @@
 
 ## <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt=""> Featured projects
 
+- **[CyberSecurity Framework](https://github.com/Medina07P/CyberSecurity)** (collaborative project): Spanish-language framework for authorized security audits and pentesting labs, covering OSINT to reporting through an interactive Bash menu, with test suites and a local AI assistant that explains results. Bash, Python, Kali Linux.
 - **[cobrosapp (SGCRC)](https://github.com/Medina07P/cobrosapp)**: multi-tenant recurring-billing system with daily reminders by email. Node.js 22, React 18, SQLite, JWT, Docker Compose.
 - **[MyConnect](https://myconnectfibraoptica.com/)**: corporate website for an ISP and custom-software company in Huila (internet plans, coverage checker, software catalog, portfolio, WhatsApp-driven contact flow). Responsive, accessible (skip link), with Open Graph metadata.
 - **[MyConnect IPTV PRO](https://github.com/Medina07P/myconnect_iptv)**: Android and Android TV streaming app (live channels, movies, series, resume watching) distributed through versioned APK releases; landing page included in the repo.
@@ -62,6 +63,7 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Web, mobile and backend**
 
@@ -88,6 +90,7 @@
 **Infrastructure and networking**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
