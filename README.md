@@ -21,7 +21,7 @@
 - <img src="assets/icons/rocket.svg" width="18" height="18" align="absmiddle" alt=""> Co-founder of **[MyConnect](https://myconnectfibraoptica.com/)** (since Dec 2025), an ISP and custom-software company in Huila: I built its website and the EverShop online-store service
 - <img src="assets/icons/coffee.svg" width="18" height="18" align="absmiddle" alt=""> Founder of **Café Valdore**, a specialty coffee e-commerce from Pitalito, Huila
 - <img src="assets/icons/shield-check.svg" width="18" height="18" align="absmiddle" alt=""> Research interests: AI, cybersecurity, networks and telecommunications, quantum computing
-- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to remote roles** · graduating June 2027 · [Resume (Spanish, PDF)](https://drive.google.com/file/d/1wfnXH-T7qpIG41oYQzHApbLEiCH3hTK1/view?usp=sharing)
+- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to remote roles** · graduating June 2027 · Resume: [English (PDF)](Resume_Jarol_Medina_EN.pdf) · [Español (PDF)](Hoja_de_Vida_Jarol_Medina.pdf)
 
 ---
 
