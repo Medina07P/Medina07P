@@ -18,9 +18,10 @@
 - <img src="assets/icons/graduation-cap.svg" width="18" height="18" align="absmiddle" alt=""> Systems Engineering at **Fundación Universitaria de Popayán (FUP)**, researcher in the **SEINSOFT** seedbed (LOGICIEL research group)
 - <img src="assets/icons/flask-conical.svg" width="18" height="18" align="absmiddle" alt=""> I build IoT + machine learning solutions for real communities in Cauca: dairy monitoring, and offline predictive analytics for a rural indigenous school
 - <img src="assets/icons/network.svg" width="18" height="18" align="absmiddle" alt=""> Network technician (SENA) with hands-on experience in **MikroTik** and Cisco equipment (FUTUTEL S.A.S, 2022 – 2025)
+- <img src="assets/icons/rocket.svg" width="18" height="18" align="absmiddle" alt=""> Co-founder of **[MyConnect](https://myconnectfibraoptica.com/)** (since Dec 2025), an ISP and custom-software company in Huila: I built its website and the EverShop online-store service
 - <img src="assets/icons/coffee.svg" width="18" height="18" align="absmiddle" alt=""> Founder of **Café Valdore**, a specialty coffee e-commerce from Pitalito, Huila
 - <img src="assets/icons/shield-check.svg" width="18" height="18" align="absmiddle" alt=""> Research interests: AI, cybersecurity, networks and telecommunications, quantum computing
-- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to new opportunities** · [Resume](https://drive.google.com/file/d/19OErVTlwmXj9xAT7m70MVlOuDYAig0GY/view?usp=drive_link)
+- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to a remote internship in 2027** (graduating June 2027) · [Resume (Spanish, PDF)](Hoja_de_Vida_Jarol_Medina.pdf)
 
 ---
 
@@ -41,6 +42,7 @@
 - **[CyberSecurity Framework](https://github.com/Medina07P/CyberSecurity)** (collaborative project): Spanish-language framework for authorized security audits and pentesting labs, covering OSINT to reporting through an interactive Bash menu, with test suites and a local AI assistant that explains results. Bash, Python, Kali Linux.
 - **[cobrosapp (SGCRC)](https://github.com/Medina07P/cobrosapp)**: multi-tenant recurring-billing system with daily reminders by email. Node.js 22, React 18, SQLite, JWT, Docker Compose.
 - **[MyConnect](https://myconnectfibraoptica.com/)**: corporate website for an ISP and custom-software company in Huila (internet plans, coverage checker, software catalog, portfolio, WhatsApp-driven contact flow). Responsive, accessible (skip link), with Open Graph metadata.
+- **[EverShop by MyConnect](https://evershopservice.myconnectfibraoptica.com/)**: subscription service that builds, hosts and maintains online stores for small businesses: Mercado Pago payments (card, PSE, Efecty), Spanish admin panel, AI agent for text and voice requests, and customer chat connected to WhatsApp through the Meta API. EverShop, Node.js, PostgreSQL, Docker.
 - **[MyConnect IPTV PRO](https://github.com/Medina07P/myconnect_iptv)**: Android and Android TV streaming app (live channels, movies, series, resume watching) distributed through versioned APK releases; landing page included in the repo.
 - **MiniMarket**, **SyncroBusiness** and **Egreplus**: offline-capable point-of-sale systems and a personal-finance app with receipt photos, published in [MyConnect's software catalog](https://myconnectfibraoptica.com/) with release channels on GitHub ([Inventario-releases](https://github.com/Medina07P/Inventario-releases), [SyncroBusiness-releases](https://github.com/Medina07P/SyncroBusiness-releases)).
 - **[Condor-Play](https://github.com/Medina07P/Condor-Play)** and **[LibreIPTV](https://github.com/Medina07P/LibreIPTV_Download)**: multiplatform player apps for Android, Android TV and Windows (Flutter, Kotlin, Media3 ExoPlayer, FFmpeg).
