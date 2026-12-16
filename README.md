@@ -39,19 +39,41 @@
 
 ## <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt=""> Featured projects
 
-- **EverShop SaaS** (MyConnect, private repo): production platform for subscription online stores, with one isolated container, PostgreSQL database and storage per tenant, automated provisioning with rollback, staged rollouts, encrypted backups, and AI tools for merchants (store assistant, WhatsApp support, Meta ads). TypeScript, Next.js, PostgreSQL, Drizzle ORM, Docker, Caddy, Vitest.
-- **[Vedra](https://github.com/marlon890/Vedra-Documental-Determinista)** (formerly Nexo, collaborative project): local document management app. I built its experimental AI-generated text detector: offline, isolated process, windowed analysis with per-page map and abstention, SHA-256-verified installer. Python, Transformers (mDeBERTa-v3).
-- **[CyberSecurity Framework](https://github.com/Medina07P/CyberSecurity)** (collaborative project): Spanish-language framework for authorized security audits and pentesting labs, covering OSINT to reporting through an interactive Bash menu, with test suites and a local AI assistant that explains results. Bash, Python, Kali Linux.
-- **[cobrosapp (SGCRC)](https://github.com/Medina07P/cobrosapp)**: multi-tenant recurring-billing system with daily reminders by email. Node.js 22, React 18, SQLite, JWT, Docker Compose.
-- **[MyConnect](https://myconnectfibraoptica.com/)**: corporate website for an ISP and custom-software company in Huila (internet plans, coverage checker, software catalog, portfolio, WhatsApp-driven contact flow). Responsive, accessible (skip link), with Open Graph metadata.
-- **[EverShop by MyConnect](https://evershopservice.myconnectfibraoptica.com/)**: subscription service that builds, hosts and maintains online stores for small businesses: Mercado Pago payments (card, PSE, Efecty), Spanish admin panel, AI agent for text and voice requests, and customer chat connected to WhatsApp through the Meta API. EverShop, Node.js, PostgreSQL, Docker.
-- **[MyConnect IPTV PRO](https://github.com/Medina07P/myconnect_iptv)**: Android and Android TV streaming app (live channels, movies, series, resume watching) distributed through versioned APK releases; landing page included in the repo.
-- **MiniMarket**, **SyncroBusiness** and **Egreplus**: offline-capable point-of-sale systems and a personal-finance app with receipt photos, published in [MyConnect's software catalog](https://myconnectfibraoptica.com/) with release channels on GitHub ([Inventario-releases](https://github.com/Medina07P/Inventario-releases), [SyncroBusiness-releases](https://github.com/Medina07P/SyncroBusiness-releases)).
-- **[Condor-Play](https://github.com/Medina07P/Condor-Play)** and **[LibreIPTV](https://github.com/Medina07P/LibreIPTV_Download)**: multiplatform player apps for Android, Android TV and Windows (Flutter, Kotlin, Media3 ExoPlayer, FFmpeg).
-- **[traffic-signs-cnn](https://github.com/Medina07P/traffic-signs-cnn)**: traffic sign detection on GTSRB (43 classes), CNN with ~93 % accuracy, OpenCV, BERT Q&A agent in Spanish, Gradio on Hugging Face Spaces.
+### SaaS platforms and AI
+
+- **EverShop SaaS** (MyConnect, private repo): the platform behind the EverShop service. Each store gets its own isolated container, PostgreSQL database and storage, with automated provisioning and rollback, staged rollouts, encrypted backups, plans and billing, and AI tools for merchants (store assistant, WhatsApp support, Meta ads). TypeScript, Next.js, PostgreSQL 16, Drizzle ORM, Docker, Caddy, Chatwoot, Vitest.
+- **[Vedra](https://github.com/marlon890/Vedra-Documental-Determinista)** (formerly Nexo, collaborative project): local document management app with full-text search, versioning, PDF tools and local RAG. My part: the AI-text detection module. Python, React, TypeScript, SQLite.
+- **AI-generated text detector** (IA_Detector, private research repo): offline detector for extracted document text, used by Vedra. Candidate model comparison with sealed test split, mDeBERTa-v3 fine-tuning, abstention, SHA-256-verified package. Experimental signal, not proof of authorship. Python, Transformers, FastAPI, Docker.
+- **Chatbot SaaS** (private repo): multi-tenant embeddable AI agent with API keys and rate limiting. Cloudflare Workers and KV, JavaScript widget, Python + Playwright onboarding, Ollama / Gemini.
+- **Valdo** (private repo): Café Valdore's assistant on Cloudflare Workers, Gemini 2.5 Flash with local Ollama fallback and live stock from Firestore.
+
+### Business software
+
+- **SyncroBusiness** (private repo · [releases](https://github.com/Medina07P/SyncroBusiness-releases)): multi-business point of sale for cafés, ice-cream shops and small restaurants. Cashier, kitchen screen and tablets sync in real time over local Wi-Fi with no internet, then to the cloud. Node.js, Fastify, WebSocket, SQLite, React PWA, TypeScript.
+- **MiniMarket** (private repo · [releases](https://github.com/Medina07P/Inventario-releases)): offline-first PWA for neighborhood stores: POS with barcode reader, inventory ledger, purchases, customers, suppliers, reports and backups. React 19, TypeScript, Dexie (IndexedDB), Clean Architecture.
+- **Egreplus** (private repo): personal finance PWA that records income and expenses with a receipt photo. React 19, Vite, Tailwind, Supabase (Postgres, Auth, Storage, RLS).
+- **[cobrosapp (SGCRC)](https://github.com/Medina07P/cobrosapp)**: multi-tenant recurring-billing system with daily email reminders. Node.js 22, React 18, SQLite, JWT, Docker Compose.
+
+### Websites
+
+- **[MyConnect](https://myconnectfibraoptica.com/)**: corporate site with an admin CMS for an ISP and software company: plans, coverage checker, software catalog and quote requests. Next.js, Payload CMS, PostgreSQL (Supabase), Tailwind, Vitest, Playwright, axe, Lighthouse CI, Docker, Caddy.
+- **[EverShop by MyConnect](https://evershopservice.myconnectfibraoptica.com/)**: commercial website of the subscription online-store service (the platform itself is EverShop SaaS, above).
+- **[cafevaldore.com](https://www.cafevaldore.com)**: specialty coffee e-commerce with Firebase auth, real-time chat and admin panel.
+
+### Android TV and multiplatform apps
+
+- **[Cóndor Play](https://github.com/Medina07P/Condor-Play)**: native Android TV app (Kotlin, Jetpack Compose for TV, Media3 ExoPlayer, Room, Firebase, TMDB), plus Windows releases and a Jellyfin server integration.
+- **[MyConnect IPTV PRO](https://github.com/Medina07P/myconnect_iptv)**: Flutter app for Android, Android TV and Windows with per-user lists and a web admin panel.
+- **[LibreIPTV](https://github.com/Medina07P/LibreIPTV_Download)**: Android TV and mobile player, with landing page on Cloudflare Pages and a Vue 3 admin panel.
+- **TV Fibra** (private repo, in development): live-TV app for set-top boxes with UDP multicast and HTTP fallback.
+
+### Security, AI and academic
+
+- **[CyberSecurity Framework](https://github.com/Medina07P/CyberSecurity)** (collaborative project): framework for authorized security audits and pentesting labs, from OSINT to reporting, with test suites and a local AI assistant. Bash, Python, Kali Linux.
+- **[traffic-signs-cnn](https://github.com/Medina07P/traffic-signs-cnn)**: traffic sign detection on GTSRB (43 classes), CNN with ~93 % accuracy, OpenCV, BERT agent, Gradio on Hugging Face Spaces.
+- **[Fashion classifier](https://github.com/Medina07P/SVM)**: SVM on Fashion-MNIST (91.16 % test accuracy) served with Flask.
+- **[N_queens](https://github.com/Medina07P/N_queens)**: genetic algorithm with Tkinter UI and Flask REST API.
 - **[sistema-gestion-produccion-code](https://github.com/Medina07P/sistema-gestion-produccion-code)**: layered Java 17 desktop app (Swing, Hibernate, MySQL) for harvest weighing and payroll.
-- **[N_queens](https://github.com/Medina07P/N_queens)**: genetic algorithm for the N-Queens problem with Tkinter UI and Flask REST API.
-- **[cafevaldore.com](https://www.cafevaldore.com)**: e-commerce site with Firebase auth, real-time chat and admin panel.
 
 ---
 
@@ -65,6 +87,7 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -78,6 +101,17 @@
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![ASP.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Payload CMS](https://img.shields.io/badge/Payload%20CMS-000000?style=flat-square&logo=payloadcms&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
@@ -88,6 +122,10 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-444444?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-444444?style=flat-square)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
 ![Qiskit](https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white)
 
@@ -104,6 +142,10 @@
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![CI/CD workflows](https://img.shields.io/badge/CI%2FCD%20workflows-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
