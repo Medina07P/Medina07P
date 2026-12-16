@@ -43,7 +43,7 @@
 
 - **EverShop SaaS** (MyConnect, private repo): the platform behind the EverShop service. Each store gets its own isolated container, PostgreSQL database and storage, with automated provisioning and rollback, staged rollouts, encrypted backups, plans and billing, and AI tools for merchants (store assistant, WhatsApp support, Meta ads). TypeScript, Next.js, PostgreSQL 16, Drizzle ORM, Docker, Caddy, Chatwoot, Vitest.
 - **[Vedra](https://github.com/marlon890/Vedra-Documental-Determinista)** (formerly Nexo, collaborative project): local document management app with full-text search, versioning, PDF tools and local RAG. My part: the AI-text detection module. Python, React, TypeScript, SQLite.
-- **AI-generated text detector** (IA_Detector, private research repo): offline detector for extracted document text, used by Vedra. Candidate model comparison with sealed test split, mDeBERTa-v3 fine-tuning, abstention, SHA-256-verified package. Experimental signal, not proof of authorship. Python, Transformers, FastAPI, Docker.
+- **AI-generated text detector** (IA_Detector, private research repo): offline detector for extracted document text, used by Vedra. Candidate model comparison with sealed test split, fine-tuned BSC-LT/MrBERT-es (Spanish ModernBERT, current model), abstention, SHA-256-verified package. Experimental signal, not proof of authorship. Python, Transformers, FastAPI, Docker.
 - **Chatbot SaaS** (private repo): multi-tenant embeddable AI agent with API keys and rate limiting. Cloudflare Workers and KV, JavaScript widget, Python + Playwright onboarding, Ollama / Gemini.
 - **Valdo** (private repo): Café Valdore's assistant on Cloudflare Workers, Gemini 2.5 Flash with local Ollama fallback and live stock from Firestore.
 
@@ -58,7 +58,7 @@
 
 - **[MyConnect](https://myconnectfibraoptica.com/)**: corporate site with an admin CMS for an ISP and software company: plans, coverage checker, software catalog and quote requests. Next.js, Payload CMS, PostgreSQL (Supabase), Tailwind, Vitest, Playwright, axe, Lighthouse CI, Docker, Caddy.
 - **[EverShop by MyConnect](https://evershopservice.myconnectfibraoptica.com/)**: commercial website of the subscription online-store service (the platform itself is EverShop SaaS, above).
-- **[cafevaldore.com](https://www.cafevaldore.com)**: specialty coffee e-commerce with Firebase auth, real-time chat and admin panel.
+- **[cafevaldore.com](https://www.cafevaldore.com)**: specialty coffee e-commerce with Firebase auth, real-time chat and admin panel. Software registered with the Colombian copyright office (DNDA 13-106-27, 2025).
 
 ### Android TV and multiplatform apps
 
