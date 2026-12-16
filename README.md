@@ -21,7 +21,7 @@
 - <img src="assets/icons/rocket.svg" width="18" height="18" align="absmiddle" alt=""> Co-founder of **[MyConnect](https://myconnectfibraoptica.com/)** (since Dec 2025), an ISP and custom-software company in Huila: I built its website and the EverShop online-store service
 - <img src="assets/icons/coffee.svg" width="18" height="18" align="absmiddle" alt=""> Founder of **Café Valdore**, a specialty coffee e-commerce from Pitalito, Huila
 - <img src="assets/icons/shield-check.svg" width="18" height="18" align="absmiddle" alt=""> Research interests: AI, cybersecurity, networks and telecommunications, quantum computing
-- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to remote roles** · graduating June 2027 · Resume: [English (PDF)](https://drive.google.com/file/d/1erdAUbK9rWqdJyqaDjZsUDos96Un2iFw/view?usp=sharing) · [Español (PDF)](https://drive.google.com/file/d/1z_ifO1XYkV8EF9PQRgkRs7izLNBHoHyP/view?usp=sharing)
+- <img src="assets/icons/briefcase.svg" width="18" height="18" align="absmiddle" alt=""> **Open to remote roles** · graduating June 2027 · Resume: [English (PDF)](Resume_Jarol_Medina_EN.pdf) · [Español (PDF)](Hoja_de_Vida_Jarol_Medina.pdf)
 
 ---
 
@@ -39,6 +39,8 @@
 
 ## <img src="assets/icons/rocket.svg" width="20" height="20" align="absmiddle" alt=""> Featured projects
 
+- **EverShop SaaS** (MyConnect, private repo): production platform for subscription online stores, with one isolated container, PostgreSQL database and storage per tenant, automated provisioning with rollback, staged rollouts, encrypted backups, and AI tools for merchants (store assistant, WhatsApp support, Meta ads). TypeScript, Next.js, PostgreSQL, Drizzle ORM, Docker, Caddy, Vitest.
+- **[Vedra](https://github.com/marlon890/Vedra-Documental-Determinista)** (formerly Nexo, collaborative project): local document management app. I built its experimental AI-generated text detector: offline, isolated process, windowed analysis with per-page map and abstention, SHA-256-verified installer. Python, Transformers (mDeBERTa-v3).
 - **[CyberSecurity Framework](https://github.com/Medina07P/CyberSecurity)** (collaborative project): Spanish-language framework for authorized security audits and pentesting labs, covering OSINT to reporting through an interactive Bash menu, with test suites and a local AI assistant that explains results. Bash, Python, Kali Linux.
 - **[cobrosapp (SGCRC)](https://github.com/Medina07P/cobrosapp)**: multi-tenant recurring-billing system with daily reminders by email. Node.js 22, React 18, SQLite, JWT, Docker Compose.
 - **[MyConnect](https://myconnectfibraoptica.com/)**: corporate website for an ISP and custom-software company in Huila (internet plans, coverage checker, software catalog, portfolio, WhatsApp-driven contact flow). Responsive, accessible (skip link), with Open Graph metadata.
@@ -98,12 +100,20 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
 ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white)
+![Linux servers](https://img.shields.io/badge/Linux%20servers-333333?style=flat-square&logo=linux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![CI/CD workflows](https://img.shields.io/badge/CI%2FCD%20workflows-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 **Cloud and developer tools**
 
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=flat-square&logo=bitbucket&logoColor=white)
 ![VPS](https://img.shields.io/badge/VPS-Contabo-0F172A?style=flat-square&logo=contabo&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
 ![JetBrains Rider](https://img.shields.io/badge/Rider-000000?style=flat-square&logo=rider&logoColor=white)
@@ -111,6 +121,14 @@
 ![OpenCode](https://img.shields.io/badge/OpenCode-211E1E?style=flat-square&logo=opencode&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+
+**Architecture, methodologies and quality**
+
+- Software architecture and design, design patterns, UML (StarUML)
+- Scrum, agile and traditional methodologies
+- Test planning; black-box, gray-box and white-box testing (including security); unit, integration, system, acceptance and end-to-end testing
+- Non-functional testing: performance, load, stress, security, usability, accessibility, compatibility; positive, negative and boundary cases
+- Standards and frameworks: ISO/IEC 25010, ISO/IEC/IEEE 29119, ISO/IEC 27001, NIST CSF 2.0
 
 ---
 
